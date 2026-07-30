@@ -1,0 +1,6 @@
+name: astrbot_plugin_group_checkin
+display_name: "QQ 群签到插件"
+desc: "一款为 AstrBot 设计的 QQ 群签到插件，通过 OneBot set_group_sign API 实现定时签到、一键签到、智能通知和详细统计功能。"
+version: 1.2.0
+author: "GroupCheckin"
+repo: ""

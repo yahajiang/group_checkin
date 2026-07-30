@@ -1,0 +1,22 @@
+{
+  "notify_on_success": {
+    "description": "签到成功后是否通知管理员（私聊）",
+    "type": "bool",
+    "default": true
+  },
+  "notify_daily_report": {
+    "description": "是否启用每日签到报告（定时任务执行后发送）",
+    "type": "bool",
+    "default": true
+  },
+  "admin_qq": {
+    "description": "管理员 QQ 号（用于接收通知，留空则不发送私聊通知）",
+    "type": "string",
+    "default": ""
+  },
+  "interval_seconds": {
+    "description": "一键签到时每个群之间的间隔秒数（防风控）",
+    "type": "int",
+    "default": 5
+  }
+}

@@ -1,0 +1,2 @@
+# QQ 群打卡插件 - 无额外依赖
+# 使用 AstrBot 内置的 asyncio 调度器
